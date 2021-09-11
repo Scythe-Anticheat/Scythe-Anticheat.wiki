@@ -1,0 +1,1 @@
+To install Scythe AntiCheat, download the Scythe.AntiCheat.mcpack from the release tab. Once you have it installed import it to Minecraft and apply it to your world. No additional command blocks are required.
