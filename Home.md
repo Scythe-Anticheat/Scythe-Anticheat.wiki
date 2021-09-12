@@ -1,5 +1,5 @@
-Scythe-AntiCheat
+Welcome to the Scythe AntiCheat Wiki!
 
-Scythe AntiCheat - an AntiCheat designed for Minecraft Bedrock realms/worlds/servers.
+This wiki contains information about Scythe AntiCheat like how to setup, checks and a fag.
 
-that's pretty much it, I don't know what else to say
+Want to request a page? Make an issue
