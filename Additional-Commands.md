@@ -1,4 +1,4 @@
-To recieve anti-cheat alerts use this command: ```/function notify```
+To recieve anti-cheat alerts use: ```/function notify```
 
 To ban a user use: ```/execute <playername> ~~~ function ban```
 
