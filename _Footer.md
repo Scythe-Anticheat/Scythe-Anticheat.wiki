@@ -1,0 +1,1 @@
+Scythe AntiCheat - an AntiCheat designed for Minecraft Bedrock realms/worlds/servers.
