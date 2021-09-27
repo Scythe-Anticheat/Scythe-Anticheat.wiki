@@ -37,3 +37,6 @@ Step 2. Download and Copy your world into ```%localappdata%\Packages\Microsoft.M
 Step 3. Launch Minecraft<br />
 Step 4. Add it to the top of your behavior pack list in world settings<br />
 Step 5. Copy your world back into your server
+
+# Errors Importing?
+Sometimes you may receive an error while trying to import the .mcpack to your Minecraft. You can fix this problem by download the ```.ZIP``` version of the anticheat and renaming it into a ```.MCPACK```
