@@ -11,4 +11,4 @@ Q4: Can this detect 32ks?<br />
 A4: At the moment, no.
 
 Q5: Can it detect .give?<br />
-A5: Partially, it can detect items you wouldn't be able to get in vanilla MineCraft.
+A5: Partially, it can detect items you wouldn't be able to get in vanilla Minecraft.
