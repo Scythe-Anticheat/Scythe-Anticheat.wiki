@@ -13,7 +13,8 @@
       (E) = Instant despawn time for command block minecarts<br />
  
   Ender Pearl Glitching -><br />
-      (A) => Checks if an ender pearl is inside a climable block.
+      (A) => Checks if an ender pearl is inside a climbable block.
+
   Illegal Items -><br />
       (A) => Clears illegal items from everybodys inventories.<br />
       (B) => Clears dropped items.
