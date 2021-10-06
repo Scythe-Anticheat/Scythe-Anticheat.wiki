@@ -5,6 +5,7 @@
    AutoTotem -><br />
       (A) = Checks if a player equips a totem while moving<br />
       (B) = Checks if a player equips a totem while using an item<br />
+      (C) = Checks if a player equips a totem while sneaking<br />
       
       
    BadPackets -><br />
