@@ -2,7 +2,7 @@ By using Scythe AntiCheat you agree to the following terms;
 
 - You are responsible for all damage caused by the AntiCheat
 
-- You may not "steal" code without proper credits
+- You may not use its code without permission
 
 - You may not sell the AntiCheat
 
