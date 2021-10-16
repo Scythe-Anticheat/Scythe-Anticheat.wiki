@@ -35,5 +35,9 @@
   Jesus -><br />
       (A) => Checks if the player is above water/lava blocks.
 
+  KillAura -><br />
+      (A) => Entity check. (disabled)<br />
+      (B) => NoSwing Check.
+
   Phase -><br />
       (A) => Detect if someone moves inside a block
