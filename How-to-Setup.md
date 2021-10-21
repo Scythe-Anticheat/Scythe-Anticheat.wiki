@@ -4,9 +4,6 @@ To Use the anti-gamemode change check, you have to enable certain commands by us
 /function settings/allowGMA<br />
 /function settings/allowGMS<br />
 /function settings/allowGMC<br />
-/function settings/denyGMA<br />
-/function settings/denyGMC<br />
-/function settings/denyGMS<br />
 
 If your realm uses NPC's, its extremely recommend to use ```/function settings/npc``` or your NPC's will be instantly killed.
 If you are using Bedrock Dedicated Server its recommend to enable Authoritative Server Input in your server.properties , It will validate all movements and limit most movement hacks.
