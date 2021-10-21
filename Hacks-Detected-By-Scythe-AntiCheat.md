@@ -41,3 +41,6 @@
 
   Phase -><br />
       (A) => Detect if someone moves inside a block
+
+  Reach -><br />
+      (A) => Check if someone hits a player outside a 5 block radius
