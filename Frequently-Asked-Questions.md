@@ -12,3 +12,6 @@ A4: At the moment, no.
 
 Q5: Can it detect .give?<br />
 A5: Partially, it can detect items you wouldn't be able to get in vanilla Minecraft.
+
+Q6: Can it detect 32ks or items with weird enchants?<br />
+A5: Due to bedrock addon limitations, no.
