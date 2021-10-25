@@ -22,7 +22,6 @@
       (A) => Checks if an ender pearl is inside a climbable block.
 
   Fly -><br />
-      (A) => not finished<br />
       (B) => AirJump check (Requires GameTest FrameWork)
 
   Illegal Items -><br />
@@ -36,7 +35,6 @@
       (A) => Checks if the player is above water/lava blocks.
 
   KillAura -><br />
-      (A) => Entity check. (disabled)<br />
       (B) => NoSwing Check.
 
   Phase -><br />
