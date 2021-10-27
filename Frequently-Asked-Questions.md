@@ -19,7 +19,5 @@ A6: Due to bedrock addon limitations, no.
 Q7: In what way does this anticheat have advantages in other anticheats?
 A7: some checks dont exist in other anticheats and it gets constant updates
 
-Q8: The developer, MrDiamond64, is a hacker and also an anticheat developer???? WTF?!?!?!?!??!?!?!
+Q8: The developer, MrDiamond64, is a hacker and also an anticheat developer???? WTF?!?!?!?!??!?!?!<br />
 A8: ok
-Q8.2: why are you uac global banned
-A8.2: idk
