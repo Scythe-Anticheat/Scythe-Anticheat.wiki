@@ -32,7 +32,8 @@
       (A) => Checks if a player is using an item white hitting/interacting with items
  
   Jesus -><br />
-      (A) => Checks if the player is above water/lava blocks.
+      (A) => Checks if the player is above water/lava blocks.<br />
+      (B) => Motion Check.
 
   KillAura -><br />
       (B) => NoSwing Check.
