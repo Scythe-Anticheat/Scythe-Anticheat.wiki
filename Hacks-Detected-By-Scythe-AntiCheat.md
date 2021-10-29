@@ -9,14 +9,14 @@
       
       
    BadPackets -><br />
-      (1) = Checks if the players yaw/pitch is greater than normal
-   
+      (1) => Checks for invalid player yaw or pitch.
+
    Command Block Exploit -><br />
-      (A) = Clears animal buckets/beehives<br />
-      (B) = Replaces beehives with air<br />
-      (C) = Kill all command block minecarts<br />
-      (D) = Kills all NPC's (to disable use /function settings/npc)<br />
-      (E) = Instant despawn time for command block minecarts<br />
+      (A) => Clears animal buckets/beehives<br />
+      (B) => Replaces beehives with air<br />
+      (C) => Kill all command block minecarts<br />
+      (D) => Kills all NPC's (to disable use /function settings/npc)<br />
+      (E) => Instant despawn time for command block minecarts<br />
  
   Ender Pearl Glitching -><br />
       (A) => Checks if an ender pearl is inside a climbable block.
