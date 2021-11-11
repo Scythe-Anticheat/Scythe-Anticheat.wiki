@@ -4,6 +4,7 @@
 </div>
 <div align="center">
   <img src="https://img.shields.io/github/downloads/MrDiamond64/Scythe-AntiCheat/total?style=for-the-badge" alt="Downloads"/>
+  <img src="https://img.shields.io/github/issues/MrDiamond64/Scythe-AntiCheat?label=ISSUES%20OPEN&style=for-the-badge" alt="Issues Open"/>
 </div>
 
 Welcome to the Scythe AntiCheat Wiki!
