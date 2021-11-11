@@ -5,10 +5,12 @@
 <div align="center">
   <img src="https://img.shields.io/github/downloads/MrDiamond64/Scythe-AntiCheat/total?style=for-the-badge" alt="Downloads"/>
   <img src="https://img.shields.io/github/issues/MrDiamond64/Scythe-AntiCheat?label=ISSUES%20OPEN&style=for-the-badge" alt="Issues Open"/>
+  <img src="https://img.shields.io/github/commit-activity/m/MrDiamond64/Scythe-AntiCheat?style=for-the-badge" alt="Commits Per Week"/>
+  <img src="https://img.shields.io/github/last-commit/MrDiamond64/Scythe-AntiCheat?style=for-the-badge" alt="Last Commit"/>
 </div>
 
 Welcome to the Scythe AntiCheat Wiki!
 
-This wiki contains information about Scythe AntiCheat like how to setup, checks and a FAQ.
+This wiki contains information about Scythe AntiCheat like how to setup, checks and frequently asked questions.
 
-Want to request a page? Make an issue
+Want to request a page? Make an issue on the issue tracker
