@@ -1,12 +1,11 @@
+- AutoTotem
+  - (A) -> Checks if a player equips a totem while moving and on ground
+  - (B) -> Checks if a player equips a totem while using an item
+  - (C) -> Checks if a player equips a totem while sneaking
 
-   AutoTotem -><br />
-      (A) = Checks if a player equips a totem while moving<br />
-      (B) = Checks if a player equips a totem while using an item<br />
-      (C) = Checks if a player equips a totem while sneaking<br />
-      
-  BadPackets -><br />
-      (1) = Checks if the players yaw/pitch is greater than normal<br />
-      (2) = Chat message length check (Requires GameTest Framework)
+- BadPackets
+  - (1) -> Checks for invalid player yaw/pitch
+  - (2) -> Chat message length check (Requires GameTest Framework)
    
   Command Block Exploit -><br />
       (A) = Clears animal buckets/beehives<br />
