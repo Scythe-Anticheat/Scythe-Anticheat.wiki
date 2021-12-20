@@ -36,5 +36,5 @@
 !fly <playername (Optional)> - Enables fly mode.<br />
 !invsee <playername> - View the contents of a players inventory.<br />
 !notify - Enabled hack alerts.<br />
-!tag <tag || reset> - Set a custom message tag.<br />
+!tag <tag> - Set a custom message tag.<br />
 !vanish - Puts you into vanish.<br />
