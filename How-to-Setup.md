@@ -38,6 +38,7 @@ Step 5. Copy your world back into your server
 # Errors Importing?
 Sometimes you may receive an error while trying to import the .mcpack to your Minecraft. You can fix this problem by download the ```.ZIP``` version of the anticheat and renaming it into a ```.MCPACK```
 
+
 # Setting up GameTest modules
 A new addition of Scythe AntiCheat is that you can easily configure the gametest modules to your liking!
 
@@ -46,7 +47,7 @@ A new installation of Scythe Anticheat should have this config:
 ```
 export default
 {
-    "debug": true,
+    "debug": false,
     "customcommands": {
         "ban": true,
         "kick": true,
@@ -65,7 +66,7 @@ export default
             "maxlength": 512
         },
         "spammerA": {
-            "enabled": false
+            "enabled": true
         },
         "spammerB": {
             "enabled": true
@@ -117,14 +118,6 @@ export default
 ```
 This may be hard to understand but we will walk you through the process of understanding it!
 
-## Debug Mode
-Debug mode is a state where Scythe AntiCheat will output debug logs to the Content Log
-
-### Example
-```
-    "debug": true,
-```
-
 ## Custom Command Modules
 You can enable or disable one of the custom commands by settings `true` to `false`, and vice-versa
 
@@ -144,8 +137,8 @@ You can enable or disable one of the custom commands by settings `true` to `fals
 ```
 The `ban`, `fly`, `notify`, and `vanish` commands should now be disabled.
 
-## Modules
-You can disable and enable custom modules, and even tweak their settings!<br />
+## Check Modules
+You can disable and enable checks, and even tweak their settings!<br />
 You can disable a module by setting `true` to `false` and to enable it change `false` to `true`<br />
 
 ### Example:
