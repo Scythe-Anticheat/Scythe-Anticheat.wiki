@@ -13,30 +13,35 @@ If you are using Bedrock Dedicated Server its recommend to enable Authoritative 
 ## Local Worlds<br />
 To import this AntiCheat to your worlds you must do the following steps,<br />
 Step 1. Import the .mcpack into your Minecraft<br />
-Step 2. Add it to the top of your behavior pack list in world settings
+Step 2. Add it to the top of your behavior pack list in world settings<br />
+Step 3. Enable GameTest Framework in world settings
 
 ## Realms<br />
 To import this AntiCheat to your realm you must do the following steps,<br />
-Step 1. Import the .mcpack into your Minecraft<br />
+Step 1. Import the .mcpack into your Minecraft.<br />
 Step 2. Download your world.<br />
-Step 3. Add it to the top of your behavior pack list in world settings
+Step 3. Add the Anticheat to your behaviour packs.<br />
+Step 4. Enable GameTest framework.<br />
+Step 5. Upload the world to your realm.
 
 ## Bedrock Dedicated Server (BDS)<br />
 Step 1. Import the .mcpack into your Minecraft<br />
-Step 2. Copy your world into ```%localappdata%\Packages\Microsoft.MinecraftUWP_8wekyb3d8bbwe\LocalState\games\com.mojang\minecraftWorlds```<br />
+Step 2. Copy and paste your world to this folder: ```%localappdata%\Packages\Microsoft.MinecraftUWP_8wekyb3d8bbwe\LocalState\games\com.mojang\minecraftWorlds```<br />
 Step 3. Launch Minecraft<br />
-Step 4. Add it to the top of your behavior pack list in world settings<br />
-Step 5. Copy your world back into your server
+Step 4. Add it to the top of your behaviour pack list in world settings<br />
+Step 5. Enable GameTest Framework<br />
+Step 5. Copy your world back into your server<br />
 
 ## Aternos<br />
 Step 1. Import the .mcpack into your Minecraft<br />
 Step 2. Download and Copy your world into ```%localappdata%\Packages\Microsoft.MinecraftUWP_8wekyb3d8bbwe\LocalState\games\com.mojang\minecraftWorlds```<br />
 Step 3. Launch Minecraft<br />
-Step 4. Add it to the top of your behavior pack list in world settings<br />
-Step 5. Copy your world back into your server
+Step 4. Add it to the top of your behaviour pack list in world settings<br />
+Step 5. Enable GameTest Framework<br />
+Step 5. Copy your world back into your server<br />
 
 # Errors Importing?
-Sometimes you may receive an error while trying to import the .mcpack to your Minecraft. You can fix this problem by download the ```.ZIP``` version of the anticheat and renaming it into a ```.MCPACK```
+Sometimes you may receive an error while trying to import the .mcpack to your Minecraft. You can fix this problem by download the ```.ZIP``` version of the anticheat and renaming it into a ```.MCPACK```. If this doesnt work search a tutorial on YouTube.
 
 
 # Setting up GameTest modules
@@ -204,7 +209,7 @@ In this example we have:
 - Disabled Spammer/A
 - Disabled Spammer/D
 - Disabled Namespoof/A
-- Made Namespoof/b kick players with spaces in their name
+- Made Namespoof/B kick players with spaces in their name
 - Disabled bedrock validate for the overworld
 - Set max reach to `4.00` blocks
 - Disabled Jesus/B
