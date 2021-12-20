@@ -37,3 +37,186 @@ Step 5. Copy your world back into your server
 
 # Errors Importing?
 Sometimes you may receive an error while trying to import the .mcpack to your Minecraft. You can fix this problem by download the ```.ZIP``` version of the anticheat and renaming it into a ```.MCPACK```
+
+# Setting up GameTest modules
+A new addition of Scythe AntiCheat is that you can easily configure the gametest modules to your liking!
+
+## Default Config
+A new installation of Scythe Anticheat should have this config:
+```
+export default
+{
+    "debug": true,
+    "customcommands": {
+        "ban": true,
+        "kick": true,
+        "mute": true,
+        "unmute": true,
+        "fly": true,
+        "invsee": true,
+        "notify": true,
+        "tag": true,
+        "vanish": true
+    },
+    "modules": {
+        "badpackets2": {
+            "enabled": true,
+            "minLength": 1,
+            "maxlength": 512
+        },
+        "spammerA": {
+            "enabled": false
+        },
+        "spammerB": {
+            "enabled": true
+        },
+        "spammerC": {
+            "enabled": true
+        },
+        "spammerD": {
+            "enabled": true
+        },
+        "crasherA": {
+            "enabled": true
+        },
+        "namespoofA": {
+            "enabled": true,
+            "minNameLength": 3,
+            "maxNameLength": 16
+        },
+        "namespoofB": {
+            "enabled": true,
+            "regex": "/[^A-Za-z0-9_ ]/"
+        },
+        "bedrockValidate": {
+            "overworld": true,
+            "nether": true
+        },
+        "reachA": {
+            "enabled": true,
+            "reach": 4.5
+        },
+        "jesusB": {
+            "enabled": true,
+            "minMotion": 0.0246,
+            "maxMotion": 0.027
+        },
+        "noslowA": {
+            "enabled": true,
+            "speed": 0.11
+        },
+        "illegalitemsC": {
+            "enabled": true,
+            "maxStack": 64
+        },
+        "invalidsprintA": {
+            "enabled": true
+        }
+    }
+};
+```
+This may be hard to understand but we will walk you through the process of understanding it!
+
+## Debug Mode
+Debug mode is a state where Scythe AntiCheat will output debug logs to the Content Log
+
+### Example
+```
+    "debug": true,
+```
+
+## Custom Command Modules
+You can enable or disable one of the custom commands by settings `true` to `false`, and vice-versa
+
+### Example:
+```
+"customcommands": {
+        "ban": false,
+        "kick": true,
+        "mute": true,
+        "unmute": true,
+        "fly": false,
+        "invsee": true,
+        "notify": false,
+        "tag": true,
+        "vanish": false
+    },
+```
+The `ban`, `fly`, `notify`, and `vanish` commands should now be disabled.
+
+## Modules
+You can disable and enable custom modules, and even tweak their settings!<br />
+You can disable a module by setting `true` to `false` and to enable it change `false` to `true`<br />
+
+### Example:
+```
+"modules": {
+        "badpackets2": {
+            "enabled": true,
+            "minLength": 1,
+            "maxlength": 1028
+        },
+        "spammerA": {
+            "enabled": false
+        },
+        "spammerB": {
+            "enabled": true
+        },
+        "spammerC": {
+            "enabled": true
+        },
+        "spammerD": {
+            "enabled": false
+        },
+        "crasherA": {
+            "enabled": true
+        },
+        "namespoofA": {
+            "enabled": false,
+            "minNameLength": 3,
+            "maxNameLength": 16
+        },
+        "namespoofB": {
+            "enabled": true,
+            "regex": "/[^A-Za-z0-9_]/"
+        },
+        "bedrockValidate": {
+            "overworld": false,
+            "nether": true
+        },
+        "reachA": {
+            "enabled": true,
+            "reach": 4
+        },
+        "jesusB": {
+            "enabled": false,
+            "minMotion": 0.0246,
+            "maxMotion": 0.027
+        },
+        "noslowA": {
+            "enabled": true,
+            "speed": 0.12
+        },
+        "illegalitemsC": {
+            "enabled": true,
+            "maxStack": 128
+        },
+        "invalidsprintA": {
+            "enabled": true
+        }
+    }
+```
+In this example we have:
+- Set the max message length to `1028`
+- Disabled Spammer/A
+- Disabled Spammer/D
+- Disabled Namespoof/A
+- Made Namespoof/b kick players with spaces in their name
+- Disabled bedrock validate for the overworld
+- Set max reach to `4.00` blocks
+- Disabled Jesus/B
+- Set NoSlow/A check for speeds greater then `0.12`
+- Made IllegalItems/C check for items stacked over `128`
+
+## Outcome
+Tada! You just became a pro at customizing your Scythe AntiCheat configuration.
