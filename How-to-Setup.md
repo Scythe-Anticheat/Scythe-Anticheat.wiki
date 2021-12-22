@@ -95,6 +95,7 @@ export default
             "regex": "/[^A-Za-z0-9_ ]/"
         },
         "bedrockValidate": {
+            "enabled": true,
             "overworld": true,
             "nether": true
         },
@@ -179,6 +180,7 @@ You can disable a module by setting `true` to `false` and to enable it change `f
             "regex": "/[^A-Za-z0-9_]/"
         },
         "bedrockValidate": {
+            "enabled": true,
             "overworld": false,
             "nether": true
         },
