@@ -8,4 +8,6 @@ By using Scythe AntiCheat you agree to the following terms;
 
 - You may not redistribute the AntiCheat without credit.
 
-- You may not claim it as your own, please provide proper credits.
+- You may not claim it as your own, please provide proper credit
+
+- If you are caught breaking this license you agree that you may be put on a permanent blacklist.
