@@ -54,7 +54,25 @@ export default
 {
     "debug": false,
     "customcommands": {
+        "prefix": "!",
         "ban": true,
+        "clearchat": true,
+        "help": true,
+        "op": true,
+        "credits": true,
+        "allowgma": true,
+        "allowgmc": true,
+        "allowgms": true,
+        "bedrockvalidate": true,
+        "modules": true,
+        "nofrostwalker": true,
+        "npc": true,
+        "overidecommandblocksenabled": true,
+        "removecommandblocks": true,
+        "worldborder": true,
+        "ecwipe": true,
+        "freeze": true,
+        "stats": true,
         "kick": true,
         "mute": true,
         "unmute": true,
@@ -105,12 +123,12 @@ export default
         },
         "jesusB": {
             "enabled": true,
-            "minMotion": 0.0246,
-            "maxMotion": 0.027
+            "minMotion": 0.0247,
+            "maxMotion": 0.0269
         },
         "noslowA": {
             "enabled": true,
-            "speed": 0.11
+            "speed": 0.12
         },
         "illegalitemsC": {
             "enabled": true,
@@ -118,6 +136,10 @@ export default
         },
         "invalidsprintA": {
             "enabled": true
+        },
+        "flyA": {
+            "enabled": true,
+            "yChange": 0.375
         }
     }
 };
@@ -129,8 +151,26 @@ You can enable or disable one of the custom commands by settings `true` to `fals
 
 ### Example:
 ```
-"customcommands": {
+    "customcommands": {
+        "prefix": "!",
         "ban": false,
+        "clearchat": true,
+        "help": true,
+        "op": true,
+        "credits": true,
+        "allowgma": true,
+        "allowgmc": true,
+        "allowgms": true,
+        "bedrockvalidate": true,
+        "modules": true,
+        "nofrostwalker": true,
+        "npc": true,
+        "overidecommandblocksenabled": true,
+        "removecommandblocks": true,
+        "worldborder": true,
+        "ecwipe": true,
+        "freeze": true,
+        "stats": true,
         "kick": true,
         "mute": true,
         "unmute": true,
@@ -149,7 +189,7 @@ You can disable a module by setting `true` to `false` and to enable it change `f
 
 ### Example:
 ```
-"modules": {
+    "modules": {
         "badpackets2": {
             "enabled": true,
             "minLength": 1,
@@ -186,16 +226,16 @@ You can disable a module by setting `true` to `false` and to enable it change `f
         },
         "reachA": {
             "enabled": true,
-            "reach": 4
+            "reach": 4.0
         },
         "jesusB": {
             "enabled": false,
-            "minMotion": 0.0246,
-            "maxMotion": 0.027
+            "minMotion": 0.0247,
+            "maxMotion": 0.0269
         },
         "noslowA": {
             "enabled": true,
-            "speed": 0.12
+            "speed": 0.13
         },
         "illegalitemsC": {
             "enabled": true,
@@ -203,6 +243,10 @@ You can disable a module by setting `true` to `false` and to enable it change `f
         },
         "invalidsprintA": {
             "enabled": true
+        },
+        "flyA": {
+            "enabled": true,
+            "yChange": 0.375
         }
     }
 ```
@@ -215,7 +259,7 @@ In this example we have:
 - Disabled bedrock validate for the overworld
 - Set max reach to `4.00` blocks
 - Disabled Jesus/B
-- Set NoSlow/A check for speeds greater then `0.12`
+- Set NoSlow/A check for speeds greater then `0.13`
 - Made IllegalItems/C check for items stacked over `128`
 
 ## Outcome
