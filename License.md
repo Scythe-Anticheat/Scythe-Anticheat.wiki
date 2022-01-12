@@ -1,3 +1,5 @@
+Note: This license no longer effects Scythe Anticheat. We now use the GPL-3.0 license.
+
 By using Scythe AntiCheat you agree to the following terms;
 
 - You are responsible for all damage caused by the AntiCheat
