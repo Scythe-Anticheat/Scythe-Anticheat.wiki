@@ -1,10 +1,10 @@
 # Main Commands
 
+/function op - Op's you in Scythe AntiCheat features. This allows you to run chat commands and be able to use blocks such as Command Blocks<br />
 /function help - Shows this help page.<br />
 /execute <playername> ~~~ function tools/ban - Ban the specified user.<br />
 /function credits - Shows credits, thats it.<br />
 /function notify - View all anticheat logs.<br />
-/function op - Op's you in Scythe AntiCheat features.<br />
 
 # Optional Features
 
