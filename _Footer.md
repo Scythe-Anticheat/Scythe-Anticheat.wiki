@@ -1,1 +1,1 @@
-Scythe AntiCheat - an AntiCheat designed for Minecraft Bedrock realms/worlds/servers.
+Scythe AntiCheat - The best minecraft bedrock anticheat designed for realms, worlds and servers 
