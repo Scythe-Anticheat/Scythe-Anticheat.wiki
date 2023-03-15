@@ -14,3 +14,5 @@ Welcome to the Scythe AntiCheat Wiki!
 This wiki contains information about Scythe AntiCheat like how to setup, checks and frequently asked questions.
 
 Want to request a page? Make an issue on the issue tracker
+
+⚠️ THIS WIKI HAS NOT BEEN UPDATED IN THE PAST YEAR. INFORMATION MAY NOT BE CORRECT AS OF TODAY! ⚠️
