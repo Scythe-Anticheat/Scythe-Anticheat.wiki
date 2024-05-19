@@ -16,8 +16,5 @@ A5: Partially, it can detect items you wouldn't be able to get in vanilla Minecr
 Q6: In what way does this anticheat have advantages in other anticheats?<br />
 A6: Most other anticheats dont have most of the checks we do.
 
-Q7: The developer, MrDiamond64, is a hacker and also an anticheat developer???? WTF?!?!?!?!??!?!?!<br />
-A7: ok
-
 Q8: How do I op myself?<br />
 A8: You can do `/function op` or `/tag @s add op`
